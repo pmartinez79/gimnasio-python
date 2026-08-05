@@ -1,0 +1,1 @@
+print("Hola, soy Paul Martinez y estoy encendiendo la estufa")
