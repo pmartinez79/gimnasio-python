@@ -1,5 +1,5 @@
-nombre = input("¿Cual es tu nombre?")
-edad = input("¿Cual es tu edad?")
-print(f"Hola, {nombre} y tengo {edad} años, Nunca es tarde para encender la estufa")
-
-      
+nombre = input("¿Cuál es tu nombre? ")
+edad = input("¿Cuál es tu edad? ")
+ciudad = input("¿De qué ciudad eres? ")
+print(f"Hola, {nombre}. Tienes {edad} años y eres de {ciudad}.")
+print("Nunca es tarde para encender la estufa 🔥")
